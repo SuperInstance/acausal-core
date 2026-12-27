@@ -1,0 +1,14 @@
+[package]
+name = "acausal-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Acausal equation-based modeling core: declare components and connections, compile equations to a causal DAE, simulate with conservation audits"
+repository = "https://github.com/SuperInstance/acausal-core"
+documentation = "https://docs.rs/acausal-core"
+readme = "README.md"
+keywords = ["acausal", "modelica", "dae", "simulation", "modeling"]
+categories = ["science", "mathematics", "simulation"]
+
+[dependencies]
